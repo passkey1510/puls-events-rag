@@ -1,0 +1,15 @@
+data/events_raw.json
+data/events_processed.json
+index/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Personal speaker notes (not part of deliverables)
+NOTES_DETAILLEES.md
+NOTES_DETAILLEES.pdf
+
+# Deliverable zip (built locally, not committed)
+Concevez_et_deployez_un_systeme_RAG_Kieu_Tuan/
+Concevez_et_deployez_un_systeme_RAG_Kieu_Tuan.zip

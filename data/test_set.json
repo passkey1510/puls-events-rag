@@ -1,0 +1,62 @@
+[
+  {
+    "question": "Quels concerts de jazz sont prevus a Paris ?",
+    "reference_answer": "Reponse basee sur les evenements indexes contenant des concerts de jazz a Paris, avec dates et lieux."
+  },
+  {
+    "question": "Y a-t-il des expositions d'art contemporain en ce moment ?",
+    "reference_answer": "Liste des expositions d'art contemporain actuellement en cours a Paris, avec noms des galeries et dates."
+  },
+  {
+    "question": "Quels evenements gratuits sont disponibles ce weekend ?",
+    "reference_answer": "Evenements gratuits (entree libre) prevus pour le weekend en cours a Paris."
+  },
+  {
+    "question": "Que faire avec des enfants a Paris ?",
+    "reference_answer": "Activites et evenements adaptes aux enfants a Paris, incluant spectacles, ateliers et visites."
+  },
+  {
+    "question": "Quels spectacles de theatre sont joues en ce moment ?",
+    "reference_answer": "Pieces de theatre actuellement a l'affiche a Paris, avec noms des theatres et dates."
+  },
+  {
+    "question": "Y a-t-il des festivals de musique prevus prochainement ?",
+    "reference_answer": "Festivals de musique a venir a Paris, avec dates, lieux et genres musicaux."
+  },
+  {
+    "question": "Quels evenements culturels ont lieu dans le Marais ?",
+    "reference_answer": "Evenements culturels dans le quartier du Marais (3e et 4e arrondissements de Paris)."
+  },
+  {
+    "question": "Ou voir du cinema en plein air a Paris ?",
+    "reference_answer": "Seances de cinema en plein air a Paris, avec lieux, dates et films projetes."
+  },
+  {
+    "question": "Quels ateliers creatifs sont proposes a Paris ?",
+    "reference_answer": "Ateliers creatifs (peinture, poterie, ecriture, etc.) disponibles a Paris avec horaires et conditions."
+  },
+  {
+    "question": "Y a-t-il des evenements de danse contemporaine ?",
+    "reference_answer": "Spectacles et evenements de danse contemporaine a Paris, avec compagnies, lieux et dates."
+  },
+  {
+    "question": "Quels sont les evenements au Louvre ?",
+    "reference_answer": "Expositions, visites guidees et evenements speciaux au musee du Louvre."
+  },
+  {
+    "question": "Y a-t-il des evenements de surf a Paris ?",
+    "reference_answer": "Il n'y a pas d'evenements de surf a Paris dans les donnees disponibles."
+  },
+  {
+    "question": "Quels evenements ont lieu au mois de juin ?",
+    "reference_answer": "Evenements culturels prevus au mois de juin a Paris, toutes categories confondues."
+  },
+  {
+    "question": "Ou ecouter de la musique classique a Paris ?",
+    "reference_answer": "Concerts de musique classique a Paris, avec salles de concert, orchestres et dates."
+  },
+  {
+    "question": "Quels marches ou brocantes sont prevus ?",
+    "reference_answer": "Marches, brocantes et vide-greniers a Paris avec dates et lieux."
+  }
+]
